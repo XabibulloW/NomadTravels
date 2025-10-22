@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/contact.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhbAFcwREEGTs8hL76_P0iiMMEKlTBtf96Sg&s"type="content/x-icon">
+</head>
+<body>
+    <header>
+    <nav>
+        <div>
+            <h3 style="font-size: 23px;">Nomad<span style="color: rgb(8, 117, 117);">Travels</span></h3>
+        </div>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button id="theme-toggle">dark-Mode</button>
+    </nav>
+</header>
+
+<section class="first-main-part">
+    <h1>Contact Us</h1>
+    <p>We're here to help you plan your perfect journey</p>
+</section>
+
+<section class="contact">
+  <h2>Get in Touch</h2>
+
+  <div class="contact-container">
+    <div class="contact-card">
+      <span class="icon">📞</span>
+      <h3>Call Us</h3>
+      <p>+1 (555) 123-4567</p>
+    </div>
+
+    <div class="contact-card">
+      <span class="icon">✉️</span>
+      <h3>Email</h3>
+      <p>hello@nomadtravels.com</p>
+    </div>
+
+    <div class="contact-card">
+      <span class="icon">📍</span>
+      <h3>Visit Us</h3>
+      <p>123 Explorer Street,<br>Wanderlust City</p>
+    </div>
+  </div>
+</section>
+
+<section class="message-section">
+  <div class="message-container">
+    <div class="message-form">
+      <h2>Send a Message</h2>
+
+      <form>
+        <label for="name">Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="message-image">
+      <img src="content/bukhara.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <h3>Nomad Travels</h3>
+        <p>Explore • Discover • Return</p>
+      </div>
+      <div class="footer-right">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"> 2025  </span>Nomad Travels</p>
+    </div>
+
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+    const toggle = document.getElementById("theme-toggle");
+    const html = document.documentElement;
+  
+toggle.addEventListener("click", () => {
+  html.classList.toggle("dark-mode");
+});
+</script>
+
+</body>
+</html>
